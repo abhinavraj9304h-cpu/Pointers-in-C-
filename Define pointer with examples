@@ -1,0 +1,4 @@
+Pointer - It is a type of variables which can store address of another variable.
+Note - It cannot store value.
+Example - int num = 50;
+          int *ptr = &num;
