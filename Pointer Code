@@ -1,0 +1,11 @@
+Write a program to print your class section address & value using pointer.
+
+#include<stdio.h>
+int main ()
+{
+char sec = 'C';
+char *p = &sec;
+printf("%X\n", p);
+printf("%c", *p);
+return 0;
+}
