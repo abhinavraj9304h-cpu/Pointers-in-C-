@@ -1,5 +1,10 @@
-Wild Pointer is a pointer which is declared but does not initialize with any valid variable address.
+Wild Pointer - It is a pointer which is declared but does not initialize with any valid variable address.
 If we dereference a wild pointer it always throw a garbage value.
-
 Example : int*num;
           printf("%d",*num);
+
+
+NULL Pointer - It is a pointer which is initialized with "NULL" is callled Null Pointer.
+Example : int *num = NULL;
+
+
